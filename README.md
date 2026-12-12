@@ -1,9 +1,11 @@
  <H3>NAME: T.Roshini</H3>
 <H3>REGISTER NO: 212223230175</H3>
-<H3>EX. NO.8</H3>
+<H3>EX. NO.10</H3>
 <H3>DATE:</H3>
 <H1 ALIGN =CENTER>Implementation of Speech Recognition</H1>
+
 ## Aim:
+
  To implement the conversion of live speech to text.<BR>
 ## Algorithm:
 #### Step 1: 
